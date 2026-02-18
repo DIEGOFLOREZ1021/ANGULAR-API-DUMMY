@@ -1,11 +1,11 @@
-import { Component, signal } from '@angular/core';
+import { Component,signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { ShellComponent } from "./layout/shell/shell";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, ShellComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
 })
 export class App {
   protected readonly title = signal('diego_dummy_api');
